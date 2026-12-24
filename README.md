@@ -235,7 +235,7 @@ camera for them.
 ## Building
 
 - **Windows:** double-click `build.bat`. It needs Visual Studio with "Desktop development with C++" and writes
-  `bin\Speedometer.asi`. This build hasn't been tried yet.
+  `bin\Speedometer.asi`. GitHub checks that it compiles on every push, but this build hasn't been tried in the game yet.
 - **Linux:** run `bash build.sh`. It needs clang, lld and llvm-dlltool. This build needs no Windows SDK and no C runtime
   (`src/compat` stands in for `<windows.h>`). The `Speedometer.asi` in the releases is built this way.
 - **Previews without the game:** run `bash tests/preview.sh`. It runs the plugin against stand-ins for ViceHook and draws
