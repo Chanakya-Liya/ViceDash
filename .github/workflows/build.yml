@@ -1,0 +1,28 @@
+name: Build
+on:
+  push:
+    branches: [develop]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang lld llvm
+      - run: bash build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Speedometer
+          path: |
+            bin/Speedometer.asi
+            Speedometer.ini
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: .\build.bat
+        shell: cmd
+      - run: if (!(Test-Path bin\Speedometer.asi)) { exit 1 }

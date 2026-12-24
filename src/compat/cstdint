@@ -1,0 +1,4 @@
+// Only for build.sh (see windows.h here): the SDK's <cstdint> with no C++ standard library.
+#pragma once
+#include <stdint.h>
+#include <stddef.h>

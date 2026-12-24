@@ -1,0 +1,159 @@
+# Which speedometer design each vehicle gets: model|design
+# tools/gen_vehicles.py reads this. A model that isn't listed takes its game category's design:
+#   Super super, Sports sports, Sports Classics classic_sports, Muscle muscle, Coupes & Sedans sedan,
+#   SUVs & Pickups suv, Off-Road offroad, Motorcycles & Bicycles sport_bike, Emergency & Military police,
+#   Helicopters helicopter, Planes prop_plane, Boats speedboat, Industrial & Utility industrial,
+#   Vans & Buses van, Trailers & Trains semi
+# Designs: super sports muscle classic_sports sedan compact suv pickup offroad lowrider superbike sport_bike
+#   cruiser dirt_bike scooter electric_bike bicycle van bus semi industrial police ambulance_fire military
+#   speedboat yacht jetski small_boat helicopter prop_plane jet fighter train
+#   and the specials: super cars super_strip super_tripod super_chiron super_pulse super_carbon, bikes sfb alvino.
+# A model's look also changes a little with the year in its name (before 1970, 1970-89, 1990-2009, newer).
+
+# ---- Super cars: each one its own -----------------------------------------------------------------------------
+tempesta|super
+zorrusso|super_carbon
+emerus|super_strip
+furia|super_tripod
+thrax|super_chiron
+vitello|super_pulse
+
+# ---- Cars -------------------------------------------------------------------------------------------------------
+manana|lowrider
+buccaneer|lowrider
+chino|lowrider
+hermes|lowrider
+slamvan|lowrider
+primo|lowrider
+hustler|muscle
+blista2|compact
+futo|compact
+chavosxs|compact
+caddy|compact
+caddy2|compact
+golfcarthotrod|compact
+
+# ---- Motorcycles and bicycles ---------------------------------------------------------------------------------
+sfb1000|sfb
+alvinov1|alvino
+carbonrs|superbike
+ragno|superbike
+double|sport_bike
+fcr|sport_bike
+pulsebike|sport_bike
+esskey|sport_bike
+avarus|cruiser
+cliffhanger|cruiser
+crusher|cruiser
+nightblade2|cruiser
+sovereign107|cruiser
+zombieb|cruiser
+enduro|dirt_bike
+manchez|dirt_bike
+sanchez|dirt_bike
+erode|dirt_bike
+aphid|scooter
+nimbe|scooter
+lombike|scooter
+mobilityscooter|scooter
+lectro|electric_bike
+eboost|electric_bike
+bmx|bicycle
+cruiser|bicycle
+scorcher|bicycle
+tribike|bicycle
+wheelchair|bicycle
+
+# ---- SUVs, pickups and off-road ---------------------------------------------------------------------------------
+bison|pickup
+bison1800|pickup
+bison3800|pickup
+bison900|pickup
+bobcatxl|pickup
+caracara4x4|pickup
+contender|pickup
+declasse500|pickup
+ganado|pickup
+kamacho|pickup
+montagnepu|pickup
+picador|pickup
+rancher|pickup
+rebel|pickup
+reclaimer|pickup
+reclaimerclassic|pickup
+riata|pickup
+riataclassic|pickup
+sandking_4dr|pickup
+sandkingxt|pickup
+walton|pickup
+yosemite|pickup
+yosemite1500|pickup
+guardiantx2|pickup
+crawler|offroad
+
+# ---- Emergency and military -------------------------------------------------------------------------------------
+ambulance|ambulance_fire
+ambulance2|ambulance_fire
+firetruk2|ambulance_fire
+brigade|ambulance_fire
+riot|police
+ridgway|police
+stockade|police
+patriot3|military
+apc|military
+rhino|military
+crake|military
+lazer|fighter
+cargobob|helicopter
+polmav|helicopter
+valkyrie|helicopter
+coastguard|speedboat
+
+# ---- Vans, buses, trucks and machines ---------------------------------------------------------------------------
+airbus|bus
+bus2|bus
+bus2_dmg|bus
+bus2_frag|bus
+coach|bus
+rentalbus|bus
+shuttle|bus
+hauler|semi
+packer|semi
+phantom3|semi
+benson|semi
+mule|semi
+towtruck|semi
+airmule|industrial
+metromule|industrial
+
+# ---- Air --------------------------------------------------------------------------------------------------------
+jet|jet
+jet2|jet
+shamal|jet
+nimbus|jet
+
+# ---- Water ------------------------------------------------------------------------------------------------------
+seashark|jetski
+dinghy|small_boat
+kayak|small_boat
+inflatableflamingo|small_boat
+inflatabletowring|small_boat
+pontoon|small_boat
+flatdeck|small_boat
+airgator|small_boat
+marquis|yacht
+seaenchantress|yacht
+tao|yacht
+yakuruna|yacht
+dibnah|yacht
+rhode|yacht
+calder|yacht
+
+# ---- Rail -------------------------------------------------------------------------------------------------------
+freight|train
+metrotrain2|train
+train|train
+traincar2|train
+tankercar|train
+freightcar|train
+freightgrain|train
