@@ -68,11 +68,17 @@ def dusk(w, h):
 def cut(job):
     """one preview on nothing, cropped to the speedometer"""
     folder, name, box = job
+    if folder != cut.folder:  # texture numbers mean something else in another folder
+        R.textures.clear()
+        cut.folder = folder
     R.load_fonts(folder)
     R.SS = 3
     R.BG = Image.new("RGBA", (R.CW * R.SS, R.CH * R.SS), (0, 0, 0, 0))
     im = R.paint(folder, f"{folder}/{name}.json")
     return name, im.crop(box or im.getbbox())
+
+
+cut.folder = None
 
 
 def fit(im, w, h):
